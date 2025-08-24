@@ -1,0 +1,132 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.part4{
+    border: 1px solid black;
+    height: 700px;
+    width: 100%;
+    padding-left: 50px;
+    display: flex;
+    /* padding-top: 20px; */
+}
+.part4 span{
+    color: blue;
+}
+.side1{
+    height: 700px;
+    width:50%;
+    border: 1px solid red;
+    margin-right: 5em;
+    
+}
+.side1 h1{
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.imgmain{
+    margin-top: 10px;
+    position: relative;    
+}
+
+.imgmain img{
+    height: 400px;
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+    
+}
+.smallbox{
+    position: absolute;
+    bottom: -40px;
+    min-height: 150px;
+    width:85%;
+    border: 1px solid rgb(2, 107, 255);
+    border-radius: 20px;
+    background-color: white;
+    margin-left: 10px;
+    padding-top: 5px;
+    padding-left: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    /* justify-content: center; */
+    gap: 20px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.smallbox p{
+    margin-right: 90px;
+}
+.smallbox span{
+    font-size: 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 1px solid black;   
+   
+}
+/* .click
+{
+    position: absolute;
+    
+} */
+.side2
+{
+    height: 700px;
+    width: 40%;
+    border: 1px solid rgb(0, 72, 255);
+    display: flex;
+}
+.inside1
+{
+    height: 700px;
+    width: 50%;
+    border: 1px solid black;
+    padding-top: 10px;
+    margin-right: 20px;
+    
+    
+}
+.inside2
+{
+    height: 700px;
+    width: 50%;
+    border: 1px solid black;
+    padding-top: 10px;
+    
+}
+.i1{
+    width: 100%;
+    height: 160px;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+ .i2{
+    width: 100%;
+    height: 160px;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin-bottom: 10px;
+   background-image: linear-gradient(rgba(247, 39, 39, 0.547),rgba(235, 47, 47, 0.552)),url("../img/project2.jpg"); background-size: cover;     
+   background-position: center;  
+   background-repeat: no-repeat;
+   object-fit: cover;
+
+ }
+/* .i3{
+    width: 100%;
+    height: 160px;
+    border: 1px solid black;
+    border-radius: 20px;
+}.i4{
+    width: 100%;
+    height: 160px;
+    border: 1px solid black;
+    border-radius: 20px;
+}  */
+  @media(max-width:928px)
+  {
+    .smallbox{
+        flex-direction: column;
+        align-items: center;
+    }
+  }
